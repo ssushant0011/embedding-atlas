@@ -10,6 +10,6 @@
     "@embedding-atlas/viewer": "*",
     "anywidget": "^0.9.13",
     "streamlit-component-lib": "^2.0.0",
-    "vite": "^6.1.0"
+    "vite": "^6.4.1"
   }
 }
